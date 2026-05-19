@@ -8,7 +8,7 @@ model = joblib.load('models/heart_disease_model.pkl')
 
 st.title('Heart Disease Prediction Dashboard')
 st.write('Enter patient details below to predict heart disease risk.')
-st.info('This is a machine learning demo and not a medical diagnosis tool.')
+st.info('This is a machine learning demo built using a small dataset to demonstrate data preprocessing, model training, and pipeline development skills. It is not intended for medical diagnosis.')
 
 col1, col2 = st.columns(2)
 
